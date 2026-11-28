@@ -1,0 +1,75 @@
+
+.tracking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.tracking-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #514b67;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tracking-form input,
+.tracking-form select,
+.tracking-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dedbea;
+  border-radius: 10px;
+  background: white;
+  color: #514b67;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.tracking-form input:focus,
+.tracking-form select:focus,
+.tracking-form textarea:focus {
+  border-color: #8064d8;
+}
+
+.tracking-form textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.tracking-save {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #7055c9;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tracking-save:hover {
+  background: #5d43b2;
+}
+
+.tracking-success {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #edf8ef;
+  color: #367347;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+.tracking-new:hover { border-color: #a38be7; background: #f8f6ff; }
