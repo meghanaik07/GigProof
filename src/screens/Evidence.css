@@ -11,15 +11,15 @@
   align-items: center;
   gap: 12px;
   padding: 13px 15px;
-  border: 1px solid #ebe7f4;
+  border: 1px solid #383849;
   border-radius: 12px;
-  background: #fcfbff;
-  color: #514b67;
+  background: #292b3a;
+  color: #eeeaf8;
   font-size: 13px;
 }
 
 .evidence-type svg {
-  color: #7055c9;
+  color: #b9a3ff;
   flex-shrink: 0;
 }
 
@@ -29,18 +29,18 @@
   align-items: center;
   gap: 10px;
   padding: 28px 16px;
-  border: 2px dashed #c7b9ed;
+  border: 2px dashed #8064d8;
   border-radius: 16px;
-  background: #f8f6ff;
-  color: #7055c9;
+  background: #29243d;
+  color: #c7b5ff;
   text-align: center;
   cursor: pointer;
   transition: 0.2s ease;
 }
 
 .evidence-upload:hover {
-  border-color: #8064d8;
-  background: #eee9ff;
+  border-color: #b9a3ff;
+  background: #342b50;
 }
 
 .evidence-upload strong {
@@ -48,7 +48,7 @@
 }
 
 .evidence-upload small {
-  color: #89839d;
+  color: #b2afc1;
   font-size: 12px;
 }
 
@@ -58,7 +58,7 @@
 
 .evidence-note {
   margin: 18px 0 5px;
-  color: #89839d;
+  color: #b2afc1;
   font-size: 12px;
   line-height: 1.6;
 }
@@ -71,7 +71,7 @@
 }
 
 .evidence-files > strong {
-  color: #514b67;
+  color: #eeeaf8;
   font-size: 13px;
 }
 
@@ -80,10 +80,10 @@
   align-items: center;
   gap: 10px;
   padding: 12px;
-  border: 1px solid #ebe7f4;
+  border: 1px solid #383849;
   border-radius: 11px;
-  background: white;
-  color: #514b67;
+  background: #292b3a;
+  color: #eeeaf8;
   font-size: 12px;
 }
 
@@ -93,7 +93,7 @@
 }
 
 .evidence-file > svg {
-  color: #7055c9;
+  color: #b9a3ff;
   flex-shrink: 0;
 }
 
@@ -104,7 +104,11 @@
   padding: 5px;
   border: none;
   border-radius: 7px;
-  background: #fceef0;
-  color: #c03952;
+  background: #482b3b;
+  color: #ff9aaa;
   cursor: pointer;
+}
+
+.evidence-file button:hover {
+  background: #603447;
 }

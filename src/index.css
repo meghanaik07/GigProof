@@ -3,12 +3,46 @@
   box-sizing: border-box;
 }
 
-body {
+:root {
+  color-scheme: dark;
+  background: #171923;
+  color: #f4f2fa;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
   margin: 0;
+  background: #171923;
+  color: #f4f2fa;
+}
+
+body {
   min-width: 320px;
   font-family: Inter, Arial, sans-serif;
 }
 
-button {
+button,
+input,
+select,
+textarea {
   font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  background: #242634;
+  color: #f4f2fa;
+  border-color: #454153;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9290a2;
+}
+
+button {
+  color: inherit;
 }

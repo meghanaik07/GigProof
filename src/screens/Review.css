@@ -4,16 +4,16 @@
 .review-complaint {
   margin-top: 22px;
   padding: 18px;
-  border: 1px solid #ebe7f4;
+  border: 1px solid #383849;
   border-radius: 14px;
-  background: #fcfbff;
+  background: #292b3a;
 }
 
 .review-summary h3,
 .review-evidence h3,
 .review-complaint h3 {
   margin: 0 0 15px;
-  color: #514b67;
+  color: #eeeaf8;
   font-size: 15px;
 }
 
@@ -22,22 +22,22 @@
   justify-content: space-between;
   gap: 15px;
   margin: 12px 0;
-  color: #89839d;
+  color: #b2afc1;
   font-size: 13px;
 }
 
 .review-summary p strong {
-  color: #514b67;
+  color: #f4f2fa;
   text-align: right;
 }
 
 .review-summary .review-difference {
   padding-top: 12px;
-  border-top: 1px solid #ebe7f4;
+  border-top: 1px solid #454153;
 }
 
 .review-summary .review-difference strong {
-  color: #7055c9;
+  color: #c7b5ff;
 }
 
 .review-evidence p {
@@ -45,22 +45,23 @@
   align-items: center;
   gap: 9px;
   margin: 10px 0;
-  color: #514b67;
+  color: #eeeaf8;
   font-size: 13px;
   overflow-wrap: anywhere;
 }
 
 .review-evidence p svg {
   flex-shrink: 0;
-  color: #6b9c73;
+  color: #86d6a0;
 }
 
 .review-complaint pre {
   margin: 0;
   padding: 15px;
+  border: 1px solid #454153;
   border-radius: 10px;
-  background: white;
-  color: #514b67;
+  background: #171923;
+  color: #eeeaf8;
   font-family: inherit;
   font-size: 13px;
   line-height: 1.7;
@@ -78,7 +79,7 @@
   padding: 13px;
   border: none;
   border-radius: 10px;
-  background: #7055c9;
+  background: #8064d8;
   color: white;
   font-size: 14px;
   font-weight: 600;
@@ -86,23 +87,26 @@
 }
 
 .copy-complaint:hover {
-  background: #5d43b2;
+  background: #9579ec;
 }
 
 .review-next-step {
   margin-top: 20px;
   padding: 16px;
+  border: 1px solid #51436f;
   border-radius: 12px;
-  background: #f1edff;
-  color: #514b67;
+  background: #302943;
+  color: #eeeaf8;
 }
 
 .review-next-step strong {
   font-size: 14px;
+  color: #c7b5ff;
 }
 
 .review-next-step p {
   margin: 8px 0 0;
+  color: #d0cada;
   font-size: 13px;
   line-height: 1.6;
 }
